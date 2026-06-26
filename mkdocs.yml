@@ -1,0 +1,107 @@
+site_name: HelmOS — Athlete Arena Foundation
+site_description: >-
+  The foundation docs for Athlete Arena — design, decisions, data, and the
+  rules the build obeys. Mastered in Git; published here as a clean read.
+site_url: https://speaks999.github.io/HelmOSTest/
+copyright: © 2026 HELM OS Holdings Ltd. · Confidential — sample/demo content
+
+repo_url: https://github.com/speaks999/HelmOSTest
+repo_name: speaks999/HelmOSTest
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  language: en
+  font:
+    text: Inter
+    code: JetBrains Mono
+  icon:
+    logo: material/shield-account
+    repo: fontawesome/brands/github
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: black
+      accent: amber
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: black
+      accent: amber
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - navigation.footer
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.tabs.link
+
+extra_css:
+  - stylesheets/extra.css
+
+extra:
+  status:
+    ratified: Ratified
+    draft: Draft — not yet ratified
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/speaks999/HelmOSTest
+
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+      permalink_title: Anchor link to this section
+  - pymdownx.details
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+plugins:
+  - search
+
+nav:
+  - Home: index.md
+  - Design:
+      - design/index.md
+      - Product Requirements (PRD): design/prd.md
+      - Architecture Map: design/architecture.md
+      - Data Model: design/data-model.md
+      - Regulatory Frame: design/regulatory-frame.md
+      - Decisions (ADRs):
+          - design/adr/index.md
+          - ADR-001 · Two-Region Residency: design/adr/adr-001-two-region-residency.md
+          - ADR-002 · Athlete-Sovereign RLS: design/adr/adr-002-athlete-sovereign-rls.md
+  - Handbook:
+      - handbook/index.md
+      - How This Works: handbook/how-this-works.md
+      - Glossary: handbook/glossary.md
